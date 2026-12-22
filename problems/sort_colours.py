@@ -12,6 +12,10 @@ Once we reach end of nums, start again at nums[seen_1] where seen_1 = seen_0  an
 
 This will be O(n) however it wont be just one pass as we need to repeat for 1-2s
 
+
+Post Mortem: 
+- can be more efficient (one pass only) by implementing a 2-counter as well (always at back)
+- then when we encounter 0 we swap using seen_0, if 2 then we swap using len(nums) - seen_2 - 1. 
 """
 class Solution:
     def sortColors(self, nums: list[int]) -> None:
